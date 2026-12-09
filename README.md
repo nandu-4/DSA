@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/nandu-4/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0228-summary-ranges](https://github.com/nandu-4/DSA/tree/master/0228-summary-ranges) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nandu-4/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nandu-4/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/nandu-4/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/nandu-4/DSA/tree/master/1480-running-sum-of-1d-array) |
+## Math
+|  |
+| ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nandu-4/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
