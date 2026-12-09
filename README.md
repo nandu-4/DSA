@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/nandu-4/DSA/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/nandu-4/DSA/tree/master/0344-reverse-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/nandu-4/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/nandu-4/DSA/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nandu-4/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nandu-4/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
