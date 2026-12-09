@@ -17,10 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nandu-4/DSA/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/nandu-4/DSA/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nandu-4/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nandu-4/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/nandu-4/DSA/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nandu-4/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
