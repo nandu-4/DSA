@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/nandu-4/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0503-next-greater-element-ii](https://github.com/nandu-4/DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/nandu-4/DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/nandu-4/DSA/tree/master/0739-daily-temperatures) |
 | [0908-smallest-range-i](https://github.com/nandu-4/DSA/tree/master/0908-smallest-range-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandu-4/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/nandu-4/DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/nandu-4/DSA/tree/master/0020-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/nandu-4/DSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/nandu-4/DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/nandu-4/DSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/nandu-4/DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/nandu-4/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nandu-4/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -114,4 +116,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/nandu-4/DSA/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/nandu-4/DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
