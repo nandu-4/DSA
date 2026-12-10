@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/nandu-4/DSA/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nandu-4/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/nandu-4/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0682-baseball-game](https://github.com/nandu-4/DSA/tree/master/0682-baseball-game) |
 | [0908-smallest-range-i](https://github.com/nandu-4/DSA/tree/master/0908-smallest-range-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandu-4/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/nandu-4/DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/nandu-4/DSA/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nandu-4/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bit Manipulation
 |  |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nandu-4/DSA/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/nandu-4/DSA/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/nandu-4/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nandu-4/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/nandu-4/DSA/tree/master/1544-make-the-string-great) |
